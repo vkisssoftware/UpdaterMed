@@ -1,0 +1,5 @@
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\publish\UpdaterMed.exe
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\publish\UpdaterMed.dll
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\publish\UpdaterMed.deps.json
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\publish\UpdaterMed.runtimeconfig.json
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\publish\UpdaterMed.pdb

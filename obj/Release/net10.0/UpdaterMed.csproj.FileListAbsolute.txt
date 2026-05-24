@@ -1,0 +1,14 @@
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\UpdaterMed.exe
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\UpdaterMed.deps.json
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\UpdaterMed.runtimeconfig.json
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\UpdaterMed.dll
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\UpdaterMed.pdb
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\UpdaterMed.GeneratedMSBuildEditorConfig.editorconfig
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\UpdaterMed.AssemblyInfoInputs.cache
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\UpdaterMed.AssemblyInfo.cs
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\UpdaterMed.csproj.CoreCompileInputs.cache
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\UpdaterMed.dll
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\refint\UpdaterMed.dll
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\UpdaterMed.pdb
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\UpdaterMed.genruntimeconfig.cache
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\ref\UpdaterMed.dll

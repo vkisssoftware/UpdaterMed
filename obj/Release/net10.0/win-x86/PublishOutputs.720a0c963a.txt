@@ -1,0 +1,2 @@
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\publish\win-x86\UpdaterMed.pdb
+G:\Projects\C#\UpdaterMed\UpdaterMed\bin\Release\net10.0\publish\win-x86\UpdaterMed.exe

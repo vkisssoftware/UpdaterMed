@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "XMggAzRC+c8=",
+  "success": true,
+  "projectFilePath": "G:\\Projects\\C#\\UpdaterMed\\UpdaterMed\\UpdaterMed.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Viet Dao\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.8\\microsoft.net.illink.tasks.10.0.8.nupkg.sha512",
+    "C:\\Users\\Viet Dao\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\10.0.8\\microsoft.netcore.app.runtime.win-x86.10.0.8.nupkg.sha512",
+    "C:\\Users\\Viet Dao\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\10.0.8\\microsoft.windowsdesktop.app.runtime.win-x86.10.0.8.nupkg.sha512",
+    "C:\\Users\\Viet Dao\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\10.0.8\\microsoft.aspnetcore.app.runtime.win-x86.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
