@@ -12,3 +12,4 @@ G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Debug\net10.0\refint\UpdaterMed.dll
 G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Debug\net10.0\UpdaterMed.pdb
 G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Debug\net10.0\UpdaterMed.genruntimeconfig.cache
 G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Debug\net10.0\ref\UpdaterMed.dll
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Debug\net10.0\UpdaterMed.sourcelink.json

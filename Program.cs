@@ -9,17 +9,17 @@ class Program
 {
     static async Task Main(string[] args)
     {
-        if (args.Length == 0)
-        {
-            Console.WriteLine("Thiếu tham số URL update.");
-            return;
-        }
 
         string updateUrl = args[0]; // URL zip truyền từ app chính
+        if(updateUrl == null)
+        {
+            Console.WriteLine("Thieu tham so URL update.");
+            return;
+        }
         string appFolder = AppDomain.CurrentDomain.BaseDirectory;
-        string tempZip = Path.Combine(Path.GetTempPath(), "update.zip");
+        string tempZip = Path.Combine(appFolder, "Setup.zip");
 
-        Console.WriteLine("Đang tải bản cập nhật...");
+        Console.WriteLine("Đang tai ban cap nhat...");
 
         using (HttpClient client = new HttpClient())
         {
@@ -27,12 +27,12 @@ class Program
             File.WriteAllBytes(tempZip, data);
         }
 
-        Console.WriteLine("Đang giải nén...");
-        string tempExtract = Path.Combine(Path.GetTempPath(), "update_extract");
+        Console.WriteLine("Đang giai nen...");
+        string tempExtract = Path.Combine(appFolder, "update_extract");
         if (Directory.Exists(tempExtract)) Directory.Delete(tempExtract, true);
         ZipFile.ExtractToDirectory(tempZip, tempExtract);
 
-        Console.WriteLine("Đang copy file mới...");
+        Console.WriteLine("Đang copy file moi...");
         foreach (var file in Directory.GetFiles(tempExtract, "*", SearchOption.AllDirectories))
         {
             string relativePath = file.Substring(tempExtract.Length + 1);
@@ -42,7 +42,8 @@ class Program
             File.Copy(file, destPath, true);
         }
 
-        Console.WriteLine("Cập nhật xong. Khởi động lại ứng dụng...");
+        Console.WriteLine("Cap nhat xong. Khoi dong lai ung dung...");
+        if (Directory.Exists(tempExtract)) Directory.Delete(tempExtract, true);
         Process.Start(Path.Combine(".", "MedicSale.exe")); // tên app chính
     }
 }

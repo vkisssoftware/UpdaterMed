@@ -199,3 +199,4 @@ G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\win-x86\refint\UpdaterM
 G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\win-x86\UpdaterMed.pdb
 G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\win-x86\UpdaterMed.genruntimeconfig.cache
 G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\win-x86\ref\UpdaterMed.dll
+G:\Projects\C#\UpdaterMed\UpdaterMed\obj\Release\net10.0\win-x86\UpdaterMed.sourcelink.json

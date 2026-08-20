@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UpdaterMed")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e43cf2009cd5bf18ab845a41a3b774b2371c1f53")]
 [assembly: System.Reflection.AssemblyProductAttribute("UpdaterMed")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UpdaterMed")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
